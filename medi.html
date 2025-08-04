@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function handleEvent() {
+        alert("Hi there!");
+        }
+
+        function callhandleEvent() {
+            handleEvent();
+        }
+
+        function pottery() {
+            handleEvent();
+        }
+        window.onload = function() {
+        document.getElementById("myBtn").onclick = pottery;
+        document.getElementById("myInput").onkeyup = handleEvent;
+        document.getElementById("btn").ondblclick = callhandleEvent;
+        }
+    </script>
+    <style>
+        body {
+            margin: 10px;
+            text-align: center;
+        }
+        #myBtn, #myInput {
+            font-size: 15px;
+            justify-content: center;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <button id="myBtn">Click Me</button>
+    <hr>
+    <p> Type in something in the space below and see what happens</p>
+    <input id="myInput" type="text" placeholder="Type in something">
+    <hr>
+    <button id="btn">Double Click Me</button>
+</body>
+</html>
